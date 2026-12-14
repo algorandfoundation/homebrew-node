@@ -1,8 +1,8 @@
 class Algorand < Formula
   desc "Installs Algorand node software and runs it as a launchctl service"
   homepage "https://github.com/algorand/go-algorand"
-  url "https://github.com/algorand/go-algorand/releases/download/v5.1.1-stable/node_stable_darwin-universal_5.1.1.tar.gz"
-  sha256 "bc139efe4e99d19e823bb78e79c426cc705de01940a817b2a610b12376de2499"
+  url "https://github.com/algorand/go-algorand/releases/download/v5.1.2-stable/node_stable_darwin-universal_5.1.2.tar.gz"
+  sha256 "f1a97e360323b0d68415370546a397a7772cafb243398469673722b8040e8420"
 
   depends_on :macos
 
